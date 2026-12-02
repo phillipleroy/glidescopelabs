@@ -10,3 +10,33 @@
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;min-height:44px;padding:12px;border:0;border-radius:50%;background:transparent;color:var(--ink);font:500 13px/1.2 Inter,Arial,Helvetica,sans-serif;cursor:pointer;flex-shrink:0}
 .theme-toggle[hidden]{display:none}.theme-toggle:hover{background:var(--mint);color:var(--teal)}.theme-toggle:focus-visible{outline:2px solid var(--teal);outline-offset:4px}.theme-toggle svg{width:18px;height:18px}.theme-toggle .sun{display:none}:root[data-theme="dark"] .theme-toggle .sun{display:block}:root[data-theme="dark"] .theme-toggle .moon{display:none}
 @media(max-width:640px){.site-header{flex-wrap:wrap;height:auto;min-height:96px;column-gap:12px;row-gap:0;padding-block:10px}.brand{margin-right:auto}.site-header nav{order:3;width:100%;margin-left:0;justify-content:flex-end;padding-bottom:7px}.theme-toggle{width:44px;padding:8px}}
+
+.how{margin-top:28px;border:1px solid var(--product-line);border-radius:8px;background:var(--surface);padding:34px}
+.how-intro{max-width:640px;margin-bottom:28px}
+.how-intro .eyebrow{margin-bottom:12px;color:var(--teal)}
+.how-intro p:last-child{color:var(--muted);margin:0}
+.how-steps{list-style:none;margin:0 0 30px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.how-steps li{border-top:2px solid var(--line);padding-top:16px}
+.how-num{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--mint);color:var(--teal);font-size:13px;font-weight:600;margin-bottom:12px}
+.how-steps h4{font-size:16px;font-weight:600;margin:0 0 6px}
+.how-steps p{font-size:14px;color:var(--muted);line-height:1.6;margin:0}
+.how-report{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:26px}
+.how-report>div{background:var(--mint);border:1px solid var(--panel-line);border-radius:6px;padding:20px 22px}
+.how-label{font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.how-report ul{margin:0;padding-left:18px;font-size:14px;line-height:1.7}
+.how-csdm{border-top:1px solid var(--line);padding-top:26px}
+.how-csdm-intro{max-width:760px;margin-bottom:26px}
+.how-csdm-intro>p:not(.how-label){color:var(--muted);font-size:15px;margin-bottom:14px}
+.how-questions{list-style:none;margin:0;padding:0}
+.how-questions li{font-size:14px;color:var(--muted);line-height:1.6;padding:8px 0 8px 22px;position:relative;border-top:1px solid var(--line)}
+.how-questions li:first-child{border-top:0}
+.how-questions li:before{content:"";position:absolute;left:2px;top:15px;width:8px;height:8px;border-radius:2px;background:var(--teal)}
+.how-questions strong{color:var(--ink);font-weight:600}
+.how-areas-grid{margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 28px}
+.how-areas-grid>div{padding:12px 0;border-top:1px solid var(--line)}
+.how-areas-grid dt{font-size:15px;font-weight:600;margin-bottom:3px}
+.how-areas-grid dd{margin:0;font-size:14px;color:var(--muted);line-height:1.6}
+.how-req{font-size:13px;color:var(--muted);margin:22px 0 0;padding-top:18px;border-top:1px solid var(--line)}
+.how-req strong{color:var(--ink);font-weight:600}
+@media(max-width:900px){.how-steps{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.how{padding:24px}.how-steps,.how-report,.how-areas-grid{grid-template-columns:1fr}}
