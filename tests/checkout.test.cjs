@@ -22,5 +22,5 @@ assert.equal(mutations,0);
 let children;const badge={textContent:'Coming soon'};const panel={replaceChildren(...nodes){children=nodes;}};
 const enabledDoc={querySelector(s){return s==='#product-purchase'?panel:badge;},createElement(tag){return {tag,setAttribute(name,value){this[name]=value;}};}};
 vm.runInNewContext(fs.readFileSync('dist/app.js','utf8'),{window:{GLIDESCOPE_PRODUCT:{saleReady:true,gumroadUrl:valid},GlideScopeCheckout:{getCheckoutUrl}},document:enabledDoc});
-assert.equal(badge.textContent,'Available');assert.equal(children.length,3);assert.equal(children[2].href,valid);assert.equal(children[2].tag,'a');assert.equal(children[2].textContent,'Buy on Gumroad');
+assert.equal(badge.textContent,'Available');assert.equal(children.length,3);assert.equal(children[1].href,valid);assert.equal(children[1].tag,'a');assert.equal(children[1].textContent,'Get the assessment');
 console.log(`Passed ${cases.length} checkout URL/activation cases, published product config, no-mutation fallback, and enabled DOM link rendering.`);
