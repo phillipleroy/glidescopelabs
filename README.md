@@ -43,6 +43,6 @@ GlideScopeLabs is independent and is not affiliated with or endorsed by ServiceN
 
 ## GitHub Pages deployment
 
-A manual deployment workflow is prepared at `.github/workflows/pages.yml`. It tests the checkout and publishes only `dist/`.
+GitHub Pages is enabled for this public repository at https://phillipleroy.github.io/glidescopelabs/.
 
-Pages activation is pending: GitHub rejected setup because the current account plan does not support Pages for this private repository. Keep the repository private until the owner chooses either a supporting plan or public source visibility. After Pages is enabled with GitHub Actions as its source, run the workflow from the Actions tab. Expected project address: https://phillipleroy.github.io/glidescopelabs/ (not live until deployment succeeds).
+The workflow at `.github/workflows/pages.yml` tests checkout behavior and publishes only `dist/` on pushes to `main`. It can also be run manually from the Actions tab. Deployment status is visible in GitHub Actions; a successful run is required for changes to appear live.
