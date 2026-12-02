@@ -40,3 +40,18 @@
 .how-req strong{color:var(--ink);font-weight:600}
 @media(max-width:900px){.how-steps{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.how{padding:24px}.how-steps,.how-report,.how-areas-grid{grid-template-columns:1fr}}
+
+.product-details{grid-column:1 / -1;border-top:1px solid var(--product-line)}
+.product-details>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:16px 34px;font-size:14px;font-weight:600;color:var(--teal);user-select:none}
+.product-details>summary::-webkit-details-marker{display:none}
+.product-details>summary:hover{background:var(--mint)}
+.product-details>summary:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+.product-details .chev{width:18px;height:18px;transition:transform .2s ease}
+.product-details[open] .chev{transform:rotate(180deg)}
+.product-details .when-open{display:none}
+.product-details[open] .when-open{display:inline}
+.product-details[open] .when-closed{display:none}
+.product-details[open]>summary{border-bottom:1px solid var(--line)}
+.product-details .how{margin:0;border:0;border-radius:0;background:transparent}
+@media(max-width:640px){.product-details>summary{padding:14px 24px}}
+@media(prefers-reduced-motion:reduce){.product-details .chev{transition:none}}
