@@ -16,7 +16,7 @@
   link.className = 'button checkout-link';
   link.href = url;
   link.textContent = 'Buy on Gumroad';
-  link.setAttribute('aria-label', 'Buy CSDM and CMDB Assessment on Gumroad');
+  link.setAttribute('aria-label', 'Buy CSDM Assessment Package on Gumroad');
   panel.replaceChildren(heading, description, link);
   status.textContent = 'Available';
 })();

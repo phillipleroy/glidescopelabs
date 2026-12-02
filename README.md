@@ -22,9 +22,9 @@ node tests/checkout.test.cjs
 
 ## Gumroad
 
-The checkout integration is prepared but sales are disabled. The seller profile is https://glidescopelabs.gumroad.com.
+The checkout links to the published CSDM Assessment Package at https://glidescopelabs.gumroad.com/l/kaxdzk. Pricing and file delivery are managed on Gumroad; no temporary test price is hard-coded on this site.
 
-In `dist/product-config.js`, keep `saleReady: false` until the real product is ready. Set `gumroadUrl` to the verified HTTPS Gumroad `/l/` product URL and enable `saleReady` only after confirming price, files, licensing, seller onboarding, and a successful Gumroad test purchase. Invalid or missing configuration keeps the coming-soon view. No API credentials are required for hosted checkout.
+In `dist/product-config.js`, `saleReady: true` enables the published product link. Set it to `false` to disable the purchase button. Before promoting sales, confirm price, files, licensing, seller onboarding, and a successful Gumroad test purchase. Invalid or missing configuration keeps the coming-soon view. No API credentials are required for hosted checkout.
 
 Never commit private paid downloads, credentials, bank details, or identity documents. Gumroad should deliver purchased files.
 
