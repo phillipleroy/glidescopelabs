@@ -40,3 +40,9 @@ Never commit private paid downloads, credentials, bank details, or identity docu
 The original private preview remains at https://glidescopelabs.pdlroy.chatgpt.site. GitHub changes do not automatically update that separate deployment.
 
 GlideScopeLabs is independent and is not affiliated with or endorsed by ServiceNow. Other employer and client names are intentionally excluded.
+
+## GitHub Pages deployment
+
+A manual deployment workflow is prepared at `.github/workflows/pages.yml`. It tests the checkout and publishes only `dist/`.
+
+Pages activation is pending: GitHub rejected setup because the current account plan does not support Pages for this private repository. Keep the repository private until the owner chooses either a supporting plan or public source visibility. After Pages is enabled with GitHub Actions as its source, run the workflow from the Actions tab. Expected project address: https://phillipleroy.github.io/glidescopelabs/ (not live until deployment succeeds).
